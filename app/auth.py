@@ -1,4 +1,5 @@
 ﻿from flask import Blueprint, request, jsonify, render_template, session, redirect, url_for
+from functools import wraps
 
 auth_bp = Blueprint('auth', __name__)
 
@@ -31,6 +32,20 @@ def login():
         return jsonify({'success': False, 'error': 'Неверный логин или пароль'}), 401
     return render_template('login.html', error='Неверный логин или пароль')
 
+def login_required(roles=None):
+    def decorator(f):
+        @wraps(f)
+        def wrapper(*args, **kwargs):
+            user = session.get('user')
+            if not user:
+                if request.is_json:
+                    return jsonify({'error': 'Требуется авторизация'}), 401
+                return redirect(url_for('auth.login'))
+            if roles and user.get('role') not in roles:
+                return jsonify({'error': 'Недостаточно прав'}), 403
+            return f(*args, **kwargs)
+        return wrapper
+    return decorator
 
 @auth_bp.route('/register', methods=['GET', 'POST'])
 def register():
