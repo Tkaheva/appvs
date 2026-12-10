@@ -11,6 +11,8 @@
 ## Скриншоты
 ![Дашборд](static/screenshots/dashboard.png)
 ![Отчёт](static/screenshots/report.png)
+![Авторизации в системе VoiceGuard Analytics]<img width="1054" height="105" alt="image" src="https://github.com/user-attachments/assets/21881b6a-0524-4d4a-b428-4ebbfea7275d" />
+
 
 ## Проблема
 Автосалоны теряют клиентов из-за плохих звонков менеджеров, но ручная прослушка записей не масштабируется. Нужен автоматический разбор разговора: оценка по стандартам продаж и конкретный план обучения сотрудника.
