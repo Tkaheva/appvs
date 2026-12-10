@@ -11,7 +11,8 @@
 ## Скриншоты
 ![Дашборд](static/screenshots/dashboard.png)
 ![Отчёт](static/screenshots/report.png)
-![Авторизации в системе VoiceGuard Analytics]<img width="1054" height="105" alt="image" src="https://github.com/user-attachments/assets/21881b6a-0524-4d4a-b428-4ebbfea7275d" />
+![Авторизации в системе VoiceGuard Analytics] <img width="579" height="490" alt="image" src="https://github.com/user-attachments/assets/66956947-45e6-4882-b795-ebd6d10f633a" />
+
 
 
 ## Проблема
